@@ -2,7 +2,7 @@
 
 **English** · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Version:** 2.3.3 · **Last updated:** 2026-11-22
+**Version:** 2.4.0 · **Last updated:** 2026-11-29
 
 **Status:** stable · **Offline:** needs internet for AI translation with Claude (and interface languages with no built-in translation); with the local Ollama engine nothing goes over the internet, but it needs an Ollama server running on this computer
 
@@ -157,3 +157,7 @@ Alexio — Alexandru-Ionuț Chiuță. Contact: alexio@trom.tf
 ## Summary
 
 TranslateHub is a single-file HTML page with a curated directory of 22 free translation tools plus an AI translator (plain text, rich text, file upload for 8 formats) that calls the Anthropic API with the user's own key, kept in sessionStorage. The UI ships with 20 built-in languages. The only host contacted is api.anthropic.com, and only when AI features are used. MIT licence.
+
+## Multi-translation comparator (2.4.0)
+
+- Under “⚖ Compare” you can now add up to two more pasted translations (C, D) next to A and B, with the “＋ Add another translation” button. A table shows the word-level similarity of every pair, and each extra translation shows its differences against A. Computed in the browser; **nothing is sent**, no new network requests. The personal glossary of the translation memory already existed (2.0.0) and is unchanged. New texts in fr/it/es/pt/de/hu are AI-assisted translations. Test: `tests/multi-compare.test.mjs` (synthetic data).

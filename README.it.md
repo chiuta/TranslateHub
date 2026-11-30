@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · **Italiano** · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Versione:** 2.3.3 · **Ultimo aggiornamento:** 2026-11-22
+**Versione:** 2.4.0 · **Ultimo aggiornamento:** 2026-11-29
 
 **Stato:** stabile · **Offline:** richiede Internet per la traduzione IA con Claude (e le lingue dell'interfaccia senza traduzione integrata); con il motore locale Ollama nulla passa da Internet, ma serve un server Ollama attivo su questo computer
 
@@ -135,3 +135,7 @@ Alexio — Alexandru-Ionuț Chiuță. Contatto: alexio@trom.tf
 ## Riepilogo
 
 TranslateHub è una pagina HTML in un unico file con un elenco curato di 22 strumenti di traduzione gratuiti più un traduttore IA (testo semplice, testo formattato, caricamento di file in 8 formati) che chiama l'API di Anthropic con la chiave propria dell'utente, conservata in sessionStorage. L'interfaccia è fornita con 20 lingue integrate. L'unico host contattato è api.anthropic.com, e solo quando si usano le funzioni di IA. Licenza MIT.
+
+## Confronto di più traduzioni (2.4.0)
+
+- Sotto «⚖ Confronta» puoi aggiungere fino a due traduzioni incollate (C, D) accanto ad A e B. Una tabella mostra la somiglianza per coppia (a livello di parola). Calcolo locale, non viene inviato nulla. I nuovi testi sono traduzioni assistite da IA.

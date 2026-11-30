@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · **Magyar**
 
-**Verzió:** 2.3.3 · **Utolsó frissítés:** 2026-11-22
+**Verzió:** 2.4.0 · **Utolsó frissítés:** 2026-11-29
 
 **Állapot:** stabil · **Offline:** internet szükséges ehhez: a Claude-os MI-fordításhoz (és a beépített fordítás nélküli felületi nyelvekhez); a helyi Ollama motorral semmi sem megy az interneten, de kell egy ezen a gépen futó Ollama szerver
 
@@ -137,3 +137,7 @@ Alexio — Alexandru-Ionuț Chiuță. Elérhetőség: alexio@trom.tf
 ## Összefoglaló
 
 A TranslateHub egyfájlos HTML-oldal 22 ingyenes fordítóeszköz gondosan összeállított címtárával, valamint egy MI-fordítóval (egyszerű szöveg, formázott szöveg, fájlfeltöltés 8 formátumhoz), amely az Anthropic API-t a felhasználó saját, a sessionStorage-ban tartott kulcsával hívja meg. A felület 20 beépített nyelvvel érkezik. Az egyetlen megkeresett host az api.anthropic.com, és csak az MI-funkciók használatakor. MIT licenc.
+
+## Több fordítás összehasonlítása (2.4.0)
+
+- Az „⚖ Összehasonlítás” alatt az A és B mellé legfeljebb két további beillesztett fordítás (C, D) adható. Táblázat mutatja a páronkénti hasonlóságot (szavak szintjén). Helyi számítás, semmi sem kerül elküldésre. Az új szövegek MI-támogatott (gépi) fordítások.

@@ -2,7 +2,7 @@
 
 [English](README.md) · **Română** · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Versiune:** 2.3.3 · **Ultima actualizare:** 2026-11-22
+**Versiune:** 2.4.0 · **Ultima actualizare:** 2026-11-29
 
 **Stare:** stabil · **Offline:** cere internet pentru traducerea AI cu Claude (și limbile fără traducere încorporată); cu motorul local Ollama nu trimite nimic pe internet, dar cere un server Ollama pornit pe acest calculator
 
@@ -152,3 +152,7 @@ Alexio — Alexandru-Ionuț Chiuță. Contact: alexio@trom.tf
 ## Rezumat
 
 TranslateHub este o pagină HTML într-un singur fișier cu un director curatoriat de 22 de instrumente gratuite de traducere plus un traducător AI (text simplu, text îmbogățit, încărcare de fișiere pentru 8 formate) care apelează API-ul Anthropic cu cheia proprie a utilizatorului, păstrată în sessionStorage. Interfața vine cu 20 de limbi integrate. Singura gazdă contactată este api.anthropic.com, și doar când se folosesc funcțiile AI. Licență MIT.
+
+## Comparator pentru mai multe traduceri (2.4.0)
+
+- Sub „⚖ Compară” poți adăuga acum până la două traduceri lipite în plus (C, D), lângă A și B, cu butonul „＋ Adaugă încă o traducere”. Un tabel arată similitudinea la nivel de cuvânt pentru fiecare pereche, iar fiecare traducere în plus arată diferențele față de A. Calcul în browser; **nu se trimite nimic**, fără cereri noi de rețea. Glosarul personal din memoria de traducere exista deja (2.0.0) și rămâne neschimbat. Textele noi în fr/it/es/pt/de/hu sunt traduceri asistate de AI. Test: `tests/multi-compare.test.mjs` (date sintetice).

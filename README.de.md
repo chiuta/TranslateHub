@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · **Deutsch** · [Magyar](README.hu.md)
 
-**Version:** 2.3.3 · **Zuletzt aktualisiert:** 2026-11-22
+**Version:** 2.4.0 · **Zuletzt aktualisiert:** 2026-11-29
 
 **Status:** stabil · **Offline:** braucht Internet für die KI-Übersetzung mit Claude (und Oberflächensprachen ohne eingebaute Übersetzung); mit dem lokalen Ollama-Modul geht nichts über das Internet, aber es braucht einen laufenden Ollama-Server auf diesem Computer
 
@@ -137,3 +137,7 @@ Alexio — Alexandru-Ionuț Chiuță. Kontakt: alexio@trom.tf
 ## Zusammenfassung
 
 TranslateHub ist eine HTML-Seite in einer einzigen Datei mit einem kuratierten Verzeichnis von 22 kostenlosen Übersetzungswerkzeugen plus einem KI-Übersetzer (einfacher Text, formatierter Text, Datei-Upload für 8 Formate), der die Anthropic-API mit dem eigenen, in sessionStorage gehaltenen Schlüssel des Nutzers aufruft. Die Oberfläche wird mit 20 eingebauten Sprachen ausgeliefert. Der einzige kontaktierte Host ist api.anthropic.com, und nur, wenn KI-Funktionen genutzt werden. MIT-Lizenz.
+
+## Vergleich mehrerer Übersetzungen (2.4.0)
+
+- Unter „⚖ Vergleichen“ lassen sich bis zu zwei weitere eingefügte Übersetzungen (C, D) neben A und B hinzufügen. Eine Tabelle zeigt die Ähnlichkeit je Paar (wortweise). Lokale Berechnung, nichts wird gesendet. Die neuen Texte sind KI-gestützte (automatische) Übersetzungen.
