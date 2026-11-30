@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "translatehub",
   "name": "TranslateHub — Best Free Translation Tools Directory",
-  "version": "2.3.3",
-  "updated": "2026-11-22",
+  "version": "2.3.4",
+  "updated": "2026-11-30",
   "description": "Curated directory of 22 free translation tools — Google Translate, DeepL, MateCat, OmegaT, LibreTranslate and more. Plus a built-in AI translator powered by Claude.",
   "egress": [
     {
@@ -47,8 +47,8 @@
     "translatehub.ui_lang_name",
     "translatehub.ui_lang_pref"
   ],
-  "sizeBytes": 1711736,
-  "sha256": "c86a038f626c45aaae273ac94ae75da71aa444022484379fa5e379e2f47086bb",
+  "sizeBytes": 1730996,
+  "sha256": "45ced3d5496928f97c122dbcff7e4fed71457a0b735c7648d3c47854c6f23dab",
   "csp": {
     "present": true,
     "directives": {
@@ -106,7 +106,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.1",
+    "version": "1.8.2",
     "modules": [
       "core",
       "store",
