@@ -124,7 +124,7 @@ Töltsd le az `index.html` fájlt (és `.docx` fájlokhoz a `vendor/` mappát), 
 
 ## Licenc
 
-MIT — lásd a LICENSE fájlt
+Apache-2.0 — lásd a LICENSE fájlt
 
 ## Audit
 

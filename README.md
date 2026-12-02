@@ -144,7 +144,7 @@ Download `index.html` (and, for `.docx` files, the `vendor/` folder) and open it
 
 ## License
 
-MIT — see the LICENSE file
+Apache-2.0 — see the LICENSE file
 
 ## Audit
 

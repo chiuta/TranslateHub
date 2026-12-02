@@ -124,7 +124,7 @@ Lade `index.html` (und für `.docx`-Dateien den Ordner `vendor/`) herunter und �
 
 ## Lizenz
 
-MIT — siehe Datei LICENSE
+Apache-2.0 — siehe Datei LICENSE
 
 ## Audit
 

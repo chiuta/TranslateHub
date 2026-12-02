@@ -124,7 +124,7 @@ Descarga `index.html` (y, para archivos `.docx`, la carpeta `vendor/`) y ábrelo
 
 ## Licencia
 
-MIT — véase el archivo LICENSE
+Apache-2.0 — véase el archivo LICENSE
 
 ## Auditoría
 
@@ -136,4 +136,4 @@ Alexio — Alexandru-Ionuț Chiuță. Contacto: alexio@trom.tf
 
 ## Resumen
 
-TranslateHub es una página HTML de un solo archivo con un directorio seleccionado de 22 herramientas de traducción gratuitas más un traductor de IA (texto simple, texto con formato, subida de archivos en 8 formatos) que llama a la API de Anthropic con la clave propia del usuario, guardada en sessionStorage. La interfaz se entrega con 20 idiomas integrados. El único host contactado es api.anthropic.com, y solo cuando se usan las funciones de IA. Licencia MIT.
+TranslateHub es una página HTML de un solo archivo con un directorio seleccionado de 22 herramientas de traducción gratuitas más un traductor de IA (texto simple, texto con formato, subida de archivos en 8 formatos) que llama a la API de Anthropic con la clave propia del usuario, guardada en sessionStorage. La interfaz se entrega con 20 idiomas integrados. El único host contactado es api.anthropic.com, y solo cuando se usan las funciones de IA. Licencia Apache-2.0.
