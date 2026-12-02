@@ -136,4 +136,4 @@ Alexio — Alexandru-Ionuț Chiuță. Elérhetőség: alexio@trom.tf
 
 ## Összefoglaló
 
-A TranslateHub egyfájlos HTML-oldal 22 ingyenes fordítóeszköz gondosan összeállított címtárával, valamint egy MI-fordítóval (egyszerű szöveg, formázott szöveg, fájlfeltöltés 8 formátumhoz), amely az Anthropic API-t a felhasználó saját, a sessionStorage-ban tartott kulcsával hívja meg. A felület 20 beépített nyelvvel érkezik. Az egyetlen megkeresett host az api.anthropic.com, és csak az MI-funkciók használatakor. MIT licenc.
+A TranslateHub egyfájlos HTML-oldal 22 ingyenes fordítóeszköz gondosan összeállított címtárával, valamint egy MI-fordítóval (egyszerű szöveg, formázott szöveg, fájlfeltöltés 8 formátumhoz), amely az Anthropic API-t a felhasználó saját, a sessionStorage-ban tartott kulcsával hívja meg. A felület 20 beépített nyelvvel érkezik. Az egyetlen megkeresett host az api.anthropic.com, és csak az MI-funkciók használatakor. Apache-2.0 licenc.
