@@ -136,4 +136,4 @@ Alexio — Alexandru-Ionuț Chiuță. Kontakt: alexio@trom.tf
 
 ## Zusammenfassung
 
-TranslateHub ist eine HTML-Seite in einer einzigen Datei mit einem kuratierten Verzeichnis von 22 kostenlosen Übersetzungswerkzeugen plus einem KI-Übersetzer (einfacher Text, formatierter Text, Datei-Upload für 8 Formate), der die Anthropic-API mit dem eigenen, in sessionStorage gehaltenen Schlüssel des Nutzers aufruft. Die Oberfläche wird mit 20 eingebauten Sprachen ausgeliefert. Der einzige kontaktierte Host ist api.anthropic.com, und nur, wenn KI-Funktionen genutzt werden. MIT-Lizenz.
+TranslateHub ist eine HTML-Seite in einer einzigen Datei mit einem kuratierten Verzeichnis von 22 kostenlosen Übersetzungswerkzeugen plus einem KI-Übersetzer (einfacher Text, formatierter Text, Datei-Upload für 8 Formate), der die Anthropic-API mit dem eigenen, in sessionStorage gehaltenen Schlüssel des Nutzers aufruft. Die Oberfläche wird mit 20 eingebauten Sprachen ausgeliefert. Der einzige kontaktierte Host ist api.anthropic.com, und nur, wenn KI-Funktionen genutzt werden. Apache-2.0-Lizenz.
