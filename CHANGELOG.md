@@ -1,5 +1,10 @@
 # Jurnal de modificări — TranslateHub
 
+## Unreleased (claude/improve-2026-12)
+
+- New: «Paste» button under the source text (reads the clipboard on click; appears only where the browser allows it; 8 languages). `aria-keyshortcuts` announces Ctrl/Cmd+Enter. Test: `tests/paste.test.mjs`.
+
+
 Format: [SemVer](https://semver.org/lang/ro/) (MAJOR.MINOR.PATCH). Istoricul complet al versiunilor anterioare este în secțiunea „Istoric / Changelog” din [README.ro.md](README.ro.md).
 
 ## 2.3.5 — 2026-12-13

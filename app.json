@@ -47,8 +47,8 @@
     "translatehub.ui_lang_name",
     "translatehub.ui_lang_pref"
   ],
-  "sizeBytes": 1730715,
-  "sha256": "5c2ab31cfc53fb4523dad31dec26bcee50f5f038ff6254fd5ef1d821fe73beae",
+  "sizeBytes": 1732202,
+  "sha256": "488bab81d6dc361557fb6cd99d17497fb5a620a37c9ff0d2f1d8f1291d27342c",
   "csp": {
     "present": true,
     "directives": {
@@ -106,7 +106,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "modules": [
       "core",
       "store",
