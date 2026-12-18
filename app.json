@@ -47,8 +47,8 @@
     "translatehub.ui_lang_name",
     "translatehub.ui_lang_pref"
   ],
-  "sizeBytes": 1761827,
-  "sha256": "f70fbbf6ae915da88e17fea2f3b2a35a2c8222286296932525e93b2f3523b6f4",
+  "sizeBytes": 1761645,
+  "sha256": "b9b220114b63b60c7c21fe10143d9dd60c18f90c46ebbed9472e883ecbfcc43d",
   "csp": {
     "present": true,
     "directives": {
@@ -129,16 +129,5 @@
       "search"
     ]
   },
-  "selfSerializing": true,
-  "quality": {
-    "scores": {
-      "perf": 24,
-      "a11y": 0,
-      "bp": 0,
-      "seo": 0
-    },
-    "date": "2026-12-18",
-    "tool": "Lighthouse 12.8.2",
-    "note": "emulare mobil, rețea 4G încetinită, server local fără compresie"
-  }
+  "selfSerializing": true
 }
