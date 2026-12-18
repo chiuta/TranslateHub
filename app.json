@@ -47,8 +47,8 @@
     "translatehub.ui_lang_name",
     "translatehub.ui_lang_pref"
   ],
-  "sizeBytes": 1761645,
-  "sha256": "b9b220114b63b60c7c21fe10143d9dd60c18f90c46ebbed9472e883ecbfcc43d",
+  "sizeBytes": 1763260,
+  "sha256": "2402ca913086ef70fdb4e03f1e65d81207444c7c1e27450f41482542fe56c647",
   "csp": {
     "present": true,
     "directives": {
