@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "slug": "translatehub",
+  "slug": "TranslateHub",
   "name": "TranslateHub — Best Free Translation Tools Directory",
   "version": "2.3.5",
   "updated": "2026-12-13",
@@ -47,8 +47,8 @@
     "translatehub.ui_lang_name",
     "translatehub.ui_lang_pref"
   ],
-  "sizeBytes": 1763260,
-  "sha256": "2402ca913086ef70fdb4e03f1e65d81207444c7c1e27450f41482542fe56c647",
+  "sizeBytes": 1763447,
+  "sha256": "7e0cd65871c1f2cdcaa09d2560026dfb013406d1b4d8e36ff26a999329dbc982",
   "csp": {
     "present": true,
     "directives": {
@@ -129,5 +129,16 @@
       "search"
     ]
   },
-  "selfSerializing": true
+  "selfSerializing": true,
+  "quality": {
+    "scores": {
+      "perf": 33,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 92
+    },
+    "date": "2026-12-18",
+    "tool": "Lighthouse 12.8.2",
+    "note": "emulare mobil, rețea 4G încetinită, server local fără compresie"
+  }
 }
