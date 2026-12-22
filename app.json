@@ -47,13 +47,13 @@
     "translatehub.ui_lang_name",
     "translatehub.ui_lang_pref"
   ],
-  "sizeBytes": 1763447,
-  "sha256": "7e0cd65871c1f2cdcaa09d2560026dfb013406d1b4d8e36ff26a999329dbc982",
+  "sizeBytes": 1765885,
+  "sha256": "7f1ceaf7c71c314e684c9fb946c1626ceab6c8f43d27ccd4da8ccf997dd88dd2",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'self'",
-      "script-src": "'self' sha256×14",
+      "script-src": "'self' sha256×15",
       "style-src": "'self' 'unsafe-inline'",
       "font-src": "'self' data:",
       "connect-src": "https://api.anthropic.com http://localhost:11434 http://127.0.0.1:11434",
