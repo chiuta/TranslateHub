@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "slug": "TranslateHub",
+  "slug": "translatehub",
   "name": "TranslateHub — Best Free Translation Tools Directory",
   "version": "2.3.5",
   "updated": "2026-12-13",
@@ -47,13 +47,13 @@
     "translatehub.ui_lang_name",
     "translatehub.ui_lang_pref"
   ],
-  "sizeBytes": 1767206,
-  "sha256": "6b720b4096c9da9436dad1946edfdefbe23060a8209627ae7af2ded95d1bf902",
+  "sizeBytes": 1768026,
+  "sha256": "be837d71c7ef6f2136633349aeaef1c07ff44d62a4b78c8fc7ef51e996fa2dea",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'self'",
-      "script-src": "'self' sha256×15",
+      "script-src": "'self' sha256×16",
       "style-src": "'self' 'unsafe-inline'",
       "font-src": "'self' data:",
       "connect-src": "https://api.anthropic.com http://localhost:11434 http://127.0.0.1:11434",
