@@ -2,7 +2,7 @@
 
 [English](README.md) · **Română** · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Versiune:** 2.4.1 · **Ultima actualizare:** 2026-12-26
+**Versiune:** 2.4.2 · **Ultima actualizare:** 2026-12-27
 
 **Stare:** stabil · **Offline:** cere internet pentru traducerea AI cu Claude (și limbile fără traducere încorporată); cu motorul local Ollama nu trimite nimic pe internet, dar cere un server Ollama pornit pe acest calculator
 
